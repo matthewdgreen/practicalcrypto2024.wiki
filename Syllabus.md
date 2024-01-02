@@ -45,17 +45,10 @@ Except where explicitly noted, all assignments are to be completed *individually
 * Assignment 1 is released (Due February 8)
 
 ### January 29: Intro to Cryptographic Primitives II (Symmetric key crypto continued)
-* Reading: 
+* Reading: [Boneh/Shoup Textbook](https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_6.pdf), Chapter 3, beginning of chapter through Section 3.3
  
-### 9/13: Intro to Cryptographic Primitives III (Symmetric crypto)
-* [Weekly HW 1 is released (Due Sept. 22)](https://github.com/matthewdgreen/practicalcrypto/blob/master/Assignments/weekly1.pdf)
-* Reading: [Lucky13](http://www.isg.rhul.ac.uk/tls/TLStiming.pdf)
-* Section 601.445
-  * [Cloud recording](https://wse.zoom.us/rec/share/2y-YyUTvsJ9grWSgttXKlEgnEuyWIYO3hFwWSfCI3WJtalwd6uhWz6eyV6lyXI1F.jekhuUW_4j8DfBrq)
-  * [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Slides_alishah/Crypto1_final.pdf)
-* Section 601.645
-  * [Cloud Recording](https://wse.zoom.us/rec/share/eFJkxRsk_d8NsiDOszNFifPvp_OSoGPsbXl-BCA3_EDRzY7Wjwim89bSC3UnF738.fcSlO5An1p7gJ5s9?startTime=1631549012000)
-  * [Slides (complete deck for past days)](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Crypto1-Complete.pdf)
+### January 31: Intro to Cryptographic Primitives III (Symemtric key crypto continued)
+* Reading: [Boneh/Shoup Textbook](https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_6.pdf), Chapter 3, beginning of chapter through Section 3.6, Sections 3.8 and 3.9 
  
 
 ### 9/15: Intro to Cryptographic Primitives IV (Public-key crypto I)
