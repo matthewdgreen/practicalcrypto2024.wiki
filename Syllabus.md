@@ -2,7 +2,7 @@ _Dates are subject to radical & arbitrary change. Reading assignments are due pr
 
 # Textbooks and Resources:
 
-* Dan Boneh, Victor Shoup: [**A Graduate Course in Applied Cryptography v0.5**](https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_6.pdf) (PDF available online)
+* Dan Boneh, Victor Shoup: [**A Graduate Course in Applied Cryptography v0.6**](https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_6.pdf) (PDF available online)
 * Ross Anderson: [**Security Engineering**](http://www.cl.cam.ac.uk/~rja14/book.html) (PDFs available online)
 * _Optional Reference:_ Alfred J. Menezes, Paul C. van Oorschot and Scott A. Vanstone: [Handbook of Applied Cryptography](https://cacr.uwaterloo.ca/hac/) (PDFs available online)
 
@@ -38,10 +38,10 @@ Except where explicitly noted, all assignments are to be completed *individually
 # Course Schedule
 
 ### January 22: Introduction  
-* Reading: Boneh/Shoup Textbook, Chapter 2, from chapter start through the end of Section 2.1
+* Reading: [Boneh/Shoup Textbook](https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_6.pdf), Chapter 2, from chapter start through the end of Section 2.1
 
 ### January 24: Intro to Cryptographic Primitives I (Symmetric key crypto)
-* Reading: Boneh/Shoup Textbook, Chapter 2, Sections 2.2 through 2.2.2 and section 2.3.1
+* Reading: [Boneh/Shoup Textbook](https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_6.pdf), Chapter 2, Sections 2.2 through 2.2.2 and section 2.3.1
 * Assignment 1 is released (Due February 8)
 
 ### January 29: Intro to Cryptographic Primitives II (Symmetric key crypto continued)
