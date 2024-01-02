@@ -116,7 +116,7 @@ Except where explicitly noted, all assignments are to be completed *individually
 ### April 10: Cryptographic Back Doors
 * Reading: [A systematic analysis of the Juniper Dual EC Incident](https://eprint.iacr.org/2016/376.pdf)
 
-### April 15: TBD
+### April 15: Zero-Knowledge
 
 ### April 17: Project presentations 
 
