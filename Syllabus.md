@@ -110,8 +110,10 @@ Except where explicitly noted, all assignments are to be completed *individually
 ### April 1: MPC and Private Computation IV
 
 ### April 3: Tor and Anonymity I
+* Reading: [Tor: A second generation onion router](https://www.usenix.org/legacy/publications/library/proceedings/sec04/tech/full_papers/dingledine/dingledine.pdf)
 
 ### April 8: Tor and Anonymity II
+* Reading: [Traffic analysis on iCloud Private Relay](https://people.cs.umass.edu/~amir/papers/AsiaCCS23-Private-Relay.pdf)
 
 ### April 10: Cryptographic Back Doors
 * Reading: [A systematic analysis of the Juniper Dual EC Incident](https://eprint.iacr.org/2016/376.pdf)
