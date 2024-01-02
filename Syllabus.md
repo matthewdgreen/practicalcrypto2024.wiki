@@ -68,67 +68,43 @@ Except where explicitly noted, all assignments are to be completed *individually
   * [Cloud Recording]
   * [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Crypto1-Complete.pdf)
 
-### 9/27: Intro to Elliptic Curve Crypto
-* [Weekly HW 2 is released (Due Oct. 5)](https://github.com/matthewdgreen/practicalcrypto/blob/master/Assignments/weekly2.pdf)
-* Reading: [Mining your Ps and Qs](https://factorable.net/weakkeys12.extended.pdf)
-* Section 601.445
-  * [Cloud recording](https://wse.zoom.us/rec/share/HckfIUpf971Tgw9b3myYdklwFksSZJRwv3qmHYM2ggNDzGyVoU_7_2IWJJDU6DYl.vLm66nfEb_dinaaM)
-  * [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Slides_alishah/ECC.pdf)
-* Section 601.645
-  * [Cloud Recording]
-  * [Slides]
+### February 14: Intro to Elliptic Curve Crypto
+* Reading: [Boneh/Shoup Textbook](https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_6.pdf), Chapter 15 (start) through Section 15.4
+* [Weekly HW 2 is released]
  
+### February 19: Protocols I, TLS
+* Reading: [Mining your Ps and Qs](https://factorable.net/weakkeys12.extended.pdf)
 
-### 9/29: Protocols I: TLS
-* Reading: Borisov, Goldberg, Brewer [Off-the-Record Communication](https://otr.cypherpunks.ca/otr-wpes.pdf)
-* Section 601.445
-  * [Cloud recording](https://wse.zoom.us/rec/share/eSLLchkApDpU0BUrdKN4VFif6oTysXtcIrQ1pNXNuu0xN7OSlHLjrMR9o8A4mQ7m.lE_2k58oxvbVA4qk)
-  * [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Slides_alishah/Protocols.pdf)
-* Section 601.645
-  * [Cloud Recording]
-  * [Slides]
-
-### 10/4: Protocols II: TLS Continued
+### February 21: Protocols II, TLS Continued
 * Reading: [Wagner, Schneier: Analysis of SSL 3.0](https://www.schneier.com/academic/paperfiles/paper-ssl-revised.pdf)
-* Section 601.445
-  * [Cloud recording]
-  * [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Protocols.pdf)
-* Section 601.645
-  * [Cloud Recording](https://wse.zoom.us/rec/share/7IytKGmX6QzFXQdCsxMiO9ESIAhJiMkrnlKga0FT6EadcgZFIFyaeu3WYc0x_sc.7KfLldM-bSmJIUm8)
-  * [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Slides_alishah/Protocols.pdf)
 
-### 10/6: Protocols 3: TLS Attacks
-* [Cloud recording](https://wse.zoom.us/rec/share/ABKsBr05-9dddya2AWWjvxLZ-qMXm0pRed_Pgq1MWuCJCkmMKnlv0n2JzyuXArL7.DSvmHGuONz1z1qo_?startTime=1633536069000)
-* [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Slides_alishah/Protocols.pdf)
+### February 26: Protocols 3: TLS Attacks
+* Reading: [Boneh/Shoup Textbook](https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_6.pdf), Section 21.10 (TLS session startup)
 
-### 10/11: Protocols 4: Signal
-* [Assignment 2 is released (Due Oct. 26)](https://github.com/matthewdgreen/practicalcrypto/blob/master/Assignments/Assignment2/hw2.pdf)
-* [Cloud recording](https://wse.zoom.us/rec/share/rZu15inICKLiWDFK1oFLtgHl_ygZeYfv49pZG3pZ9PBQBbIR7zgrnx7-rAUPGIGG.t1KTQw5g-r4OTuQD)
-* [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Slides_alishah/Signal.pdf)
-
-### 10/13: Side Channels I
-* Reading: [Remote timing attacks are practical](http://crypto.stanford.edu/~dabo/papers/ssl-timing.pdf)
-* [Cloud recording](https://wse.zoom.us/rec/share/1jNMb2zzuaEXcVw8xM-DdXKraqQdbnUsWi9sJYrhgxSwUWoF6-PjF4A0uQieVy58.SqS1KxcQUnRdaOcV?startTime=1634141039000)
-* [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/SideChannel.pdf) 
-
-### 10/18:  Side Channels II
-* [Cloud recording](https://wse.zoom.us/rec/share/QtN_P6WBX8EL0-d26ngivFI3G_r7mfumC-tUkb7zQXMXkdUDzi3nrLDQzNNNB2UL.LKKfOnn9EUGeFiAL?startTime=1634572828000)
-* [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/SideChannel2.pdf) 
-
-### 10/20: Multi-Party Computation and Private Computation
-* [Weekly HW 3 is released (Due Oct. 28)](https://github.com/matthewdgreen/practicalcrypto/blob/master/Assignments/weekly3.pdf)
+### February 28: Protocols 4: Signal
+* Reading: Borisov, Goldberg, Brewer [Off-the-Record Communication](https://otr.cypherpunks.ca/otr-wpes.pdf)
 * Reading: [Private contact discovery for Signal](https://signal.org/blog/private-contact-discovery/)
-* [Cloud recording](https://wse.zoom.us/rec/share/kFORkZQ-kISUz0_8UinX1aVN69IqveQ_XQLFaaL4V91QaQMl090i-9mWATSPRhkB.nOAEhO8qT-hCJzYa?startTime=1634745298000)
-* [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Slides_alishah/MPC.pdf)
+* Assignment 2 is released
 
-### 10/25: MPC and Private Computation II
-* [Cloud recording](https://wse.zoom.us/rec/share/jlZqMVuhaNirdwXMClPixphmdeN-h7AA422LSvm5TnOztr38XpV6qsXt-5BnaNqq.y-GAeCEHgxIuTWA3)
-* [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Slides_alishah/MPC_2.pdf)
+### March 4: Side Channels I
+* Reading: [Boneh/Shoup Textbook](https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_6.pdf), Section 4.3.2
 
-### 10/27: MPC and Private Computation III
-* [Cloud recording](https://wse.zoom.us/rec/share/md6xngl4jH8e1s7fqUBzuG69WP5iosmUluP7IsGQTPHPo17S78CKtQxGd5tf-oz9.30IahFe8cD2QR55J)
+### March 6: Side Channels II
+* Reading: [Remote timing attacks are practical](http://crypto.stanford.edu/~dabo/papers/ssl-timing.pdf)
 
-### 11/1: MIDTERM (in class)
+### March 11: Multi-Party Computation and Private Computation I
+* Reading: [Boneh/Shoup Textbook](https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_6.pdf), Section 22.1 (Shamir Secret Sharing)
+* Weekly HW 3 is released
+
+### March 13: MIDTERM (in class)
+
+### March 20, March 22: *JHU Spring break*
+
+### March 27: MPC and Private Computation III
+
+
+### 11/1: MPC and Private Computation II
+* Reading: Garbled Circuits, a primer
 
 ### 11/3: MPC and Private Computation IV
 * [Cloud recording](https://wse.zoom.us/rec/share/BI78XYSjMxkTQe-MpaypXDMC779byDrAQNZEIdLHp7zWfI-kySAEEJ0Fv_ZX9Mvw.tcUOqOjVxSVROVop)
