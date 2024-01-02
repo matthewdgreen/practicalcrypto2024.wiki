@@ -47,20 +47,12 @@ Except where explicitly noted, all assignments are to be completed *individually
 ### January 29: Intro to Cryptographic Primitives II (Symmetric key crypto continued)
 * Reading: [Boneh/Shoup Textbook](https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_6.pdf), Chapter 3, beginning of chapter through Section 3.3
  
-### January 31: Intro to Cryptographic Primitives III (Symemtric key crypto continued)
+### January 31: Intro to Cryptographic Primitives III (Symmetric key crypto continued)
 * Reading: [Boneh/Shoup Textbook](https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_6.pdf), Section 3.6, Sections 3.8 and 3.9
- 
 
-### 9/15: Intro to Cryptographic Primitives IV (Public-key crypto I)
-* [Project Proposals (Due Oct. 6)](https://github.com/matthewdgreen/practicalcrypto/wiki/Course-Project)
-* Reading: Boneh-Shoup Appendix A
-* Section 601.445
-  * [Cloud recording]
-  * [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Crypto1-Complete.pdf)
-* Section 601.645
-  * [Cloud Recording](https://wse.zoom.us/rec/share/iny_I-ZPoYoRfNp0TI7_BLon0B-0NnQGLyofS0GRClZ5dP6Tn1gh4pQNBOZhb0dx.Nmn1Iaodl5EIK76a)
-  * [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Slides_alishah/Crypto2.pdf)
-
+### February 5: Intro to Cryptographic Primitives IV (Public-key crypto I)
+* [Project Proposals (Due February 14)](https://github.com/matthewdgreen/practicalcrypto2024/wiki/Course-Project)
+* Reading: [Boneh/Shoup Textbook](https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_6.pdf), Appendix A (Basic Number Theory)
 
 ### 9/20: Intro to Public Key Crypto Mathematics
 * Reading: [Twenty Years of Attacks on RSA](https://crypto.stanford.edu/~dabo/papers/RSA-survey.pdf)
