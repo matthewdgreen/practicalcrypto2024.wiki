@@ -98,41 +98,28 @@ Except where explicitly noted, all assignments are to be completed *individually
 
 ### March 13: MIDTERM (in class)
 
+### March 18: Spring break
+
 ### March 20: Spring break
 
-### March 22: Spring break
+### March 25: MPC and Private Computation II
+* Reading: Garbled Circuits, a primer
 
 ### March 27: MPC and Private Computation III
 
+### April 1: MPC and Private Computation IV
 
-### 11/1: MPC and Private Computation II
-* Reading: Garbled Circuits, a primer
+### April 3: Tor and Anonymity I
 
-### 11/3: MPC and Private Computation IV
-* [Cloud recording](https://wse.zoom.us/rec/share/BI78XYSjMxkTQe-MpaypXDMC779byDrAQNZEIdLHp7zWfI-kySAEEJ0Fv_ZX9Mvw.tcUOqOjVxSVROVop)
-* [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/MPC.pdf)
+### April 8: Tor and Anonymity II
 
-### 11/8: MPC and Private Computation V
-* [Cloud recording](https://wse.zoom.us/rec/share/gGsHohuuwFqQZKA3ACM_8_ulg8QFNF2p7MbpSDKFSuOGcNZjQ8EdfpPmHpR6cMAQ.KrxlbGzc1yfRXvlg)
-* [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Slides_alishah/MPC_final.pdf)
+### April 10: Cryptographic Back Doors
+* Reading: [A systematic analysis of the Juniper Dual EC Incident](https://eprint.iacr.org/2016/376.pdf)
 
-### 11/10: Tor I
-* [Cloud recording](https://wse.zoom.us/rec/share/pEFVewffNSTk3jGRIilRGLjZ7B2YZ67nipJL0HusQfx9_6N2oLRtgVL4IuFHk73w.EZ5GcDA3iFZ3feJZ)
-* [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Slides_alishah/Tor_1.pdf)
+### April 15: TBD
 
-### 11/15: Tor 2
-* [Cloud recording](https://wse.zoom.us/rec/share/tP3hKVOUclX6uDVW_Sk32pFaWXeyOE3Dd5ruCBeTSYaEjhixkj3e_JjBqk4SLb5g.itqxCrytPzjylwKP)
+### April 17: Project presentations 
 
-### 11/17: Back Doors
-* [Cloud recording](https://wse.zoom.us/rec/share/0sXz90qu4dmxhqAFfHvHspR9Y0HE_GOvpD8VWiVazG3YISPhs_gv7tsrQFdZUrvw.79kYV5N06Pi8WBBe)
+### April 22: Project presentations 
 
-### 11/22: THANKSGIVING BREAK
-
-### 11/24: THANKSGIVING BREAK
-
-### 11/29: No Class
-* [Optional HW is released (Due Dec. 6)](https://github.com/matthewdgreen/practicalcrypto/blob/master/Assignments/optional.pdf)
-
-### 12/1: Project presentations I
-
-### 12/6: Project presentations II
+### April 24: Project presentations 
