@@ -23,9 +23,9 @@ Additional Office Hours may be available upon request.
 # Grading criteria
 
 * Written homework assignments (10% of grade, see grading notes below)
-* Programming assignments (40% of grade)
-* Midterm and final exams (20% of grade, combined)
-* Class project (20% of grade)
+* Programming assignments (35% of grade)
+* Exams (30% of grade, combined)
+* Class project (15% of grade)
 * Class participation (10% of grade)
 
 Late days: You will be provided a total of 120 late hours (the equivalent of 5 days) without penalty. We will be able to track these through gradescope. You will be responsible for not exceeding your allotment of late days, we will not accept assignments after you have used all of your late days (and they will receive a 0). Exceptions and extensions can be given
@@ -54,7 +54,7 @@ Except where explicitly noted, all assignments are to be completed *individually
 * [Project Proposals (Due February 14)](https://github.com/matthewdgreen/practicalcrypto2024/wiki/Course-Project)
 * Reading: [Boneh/Shoup Textbook](https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_6.pdf), Appendix A (Basic Number Theory)
 
-### 9/20: Intro to Public Key Crypto Mathematics
+### February 7: Intro to Public Key Crypto Mathematics
 * Reading: [Twenty Years of Attacks on RSA](https://crypto.stanford.edu/~dabo/papers/RSA-survey.pdf)
 * Both Sections
   * [Cloud recording](https://wse.zoom.us/rec/share/orESOwxRX2q6tfs8qz0ckSE6bQYSH1SzQHQWJ1v8SRs-iY8B9gvuaPRzk-SkfPjE.VGika7fqWJgtWZCc)
