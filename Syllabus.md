@@ -55,12 +55,11 @@ Except where explicitly noted, all assignments are to be completed *individually
 * Reading: [Boneh/Shoup Textbook](https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_6.pdf), Appendix A (Basic Number Theory)
 
 ### February 7: Intro to Public Key Crypto Mathematics
+* Reading: [Boneh/Shoup Textbook](https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_6.pdf), Section 10.3 (RSA)
 * Reading: [Twenty Years of Attacks on RSA](https://crypto.stanford.edu/~dabo/papers/RSA-survey.pdf)
-* Both Sections
-  * [Cloud recording](https://wse.zoom.us/rec/share/orESOwxRX2q6tfs8qz0ckSE6bQYSH1SzQHQWJ1v8SRs-iY8B9gvuaPRzk-SkfPjE.VGika7fqWJgtWZCc)
-  * [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Slides_alishah/Math.pdf)
 
-### 9/22: Crypto Primitives V (Public-key crypto cont'd II)
+### February 12: Crypto Primitives V (Public-key crypto cont'd II)
+* Reading: [Boneh/Shoup Textbook](https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_6.pdf), Section 10.4 (Diffie-Hellman)
 * Reading: [Imperfect Forward Secrecy](https://weakdh.org/imperfect-forward-secrecy-ccs15.pdf)
 * Section 601.445
   * [Cloud recording](https://wse.zoom.us/rec/share/gvLFIbigDLmsVpuhV7B7iLdd7HYfgX1YEKKn8gYAfGIA-pqIVqVl8YMMrolP6cwf.e8B6AxLZ43EWlPug)
