@@ -2,7 +2,7 @@ _Dates are subject to radical & arbitrary change. Reading assignments are due pr
 
 # Textbooks and Resources:
 
-* Dan Boneh, Victor Shoup: [**A Graduate Course in Applied Cryptography v0.5**](https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_5.pdf) (PDFs available online)
+* Dan Boneh, Victor Shoup: [**A Graduate Course in Applied Cryptography v0.5**](https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_6.pdf) (PDF available online)
 * Ross Anderson: [**Security Engineering**](http://www.cl.cam.ac.uk/~rja14/book.html) (PDFs available online)
 * _Optional Reference:_ Alfred J. Menezes, Paul C. van Oorschot and Scott A. Vanstone: [Handbook of Applied Cryptography](https://cacr.uwaterloo.ca/hac/) (PDFs available online)
 
@@ -37,34 +37,15 @@ Except where explicitly noted, all assignments are to be completed *individually
  
 # Course Schedule
 
-### 8/30: Introduction  
-* Reading: Anderson (Security Engineering), Chapter entitled [Cryptography](http://www.cl.cam.ac.uk/~rja14/Papers/SEv2-c05.pdf): Sections on Symmetric Crypto Primitives (5.4 in online version)
-* Section 601.445
-  * [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Intro.pdf)
-* Section 601.645
-  * [Cloud Recording](https://wse.zoom.us/rec/play/PKf4sMIZRv3DF9UGD03p7PQchSed6YN_80V_rb62zeNCNXlnig1ym5PfmEZLAHknlBXEtQOv8faN9fDd.huGkMduzUGIbwJzu)
-  * [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Slides_alishah/Intro.pdf)
+### January 22: Introduction  
+* Reading: Boneh/Shoup Textbook, Chapter 2, from chapter start through the end of Section 2.1
 
-### 9/1: Intro to Cryptographic Primitives I (Symmetric key crypto)
-* [Assignment 1 is released (Due Sept. 20)](https://github.com/matthewdgreen/practicalcrypto/blob/master/Assignments/Assignment1/hw1.pdf)
-* Reading (supplementary, optional): Handbook of Applied Cryptography, chapter entitled "[Block Ciphers](https://cacr.uwaterloo.ca/hac/about/chap7.pdf)".
-* Section 601.445
-  * [Cloud recording](https://wse.zoom.us/rec/share/CA0bpDYiEGLupJicHCfFlr5lZi3GIBhOBEVmNQmumXHEi_n9IGPgY4cXC3OV6_xb.omjJatPiC1fylK8L)
-  * [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Slides_alishah/Crypto1.pdf)
-* Section 601.645
-  * [Cloud Recording](https://wse.zoom.us/rec/share/ByCFi2hUndMisrQUYQO60QuRbeE65103_PCrsHMwchRlGUHtQMy-qhW_NYszI5Gm.wsCfpvnsI9QH5hUw?startTime=1630511903000)
-  * [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Crypto1-1.pdf)
+### January 24: Intro to Cryptographic Primitives I (Symmetric key crypto)
+* Reading: Boneh/Shoup Textbook, Chapter 2, Sections 2.2 through 2.2.2 and section 2.3.1
+* Assignment 1 is released (Due February 8)
 
-### 9/8: Intro to Cryptographic Primitives II (Symmetric key crypto continued)
-* Reading: Anderson (Security Engineering), Chapter entitled [Cryptography](http://www.cl.cam.ac.uk/~rja14/Papers/SEv2-c05.pdf):
-Asymmetric Crypto Primitives (5.7 in online version).
-* Reading (supplementary, optional): Handbook of Applied Cryptography, chapter entitled "[Public Key Encryption](https://cacr.uwaterloo.ca/hac/about/chap8.pdf)".
-* Section 601.445
-  * [Cloud recording](https://wse.zoom.us/rec/share/ttk86jlHCne3oEPi4dqIAPw0Ynj6qLGbTrXwPFUBKYozpe17N0IDTKJlGDVpIX7Y.OidHPMol0ehgS_FA?startTime=1631116611000)
-  * [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Crypto1-Complete.pdf)
-* Section 601.645
-  * [Cloud Recording](https://wse.zoom.us/rec/share/ksuQ-RoZ_t1wP4jygjVDOEWwBBacfYceM1HZxA24hY_knd0S_EtovWDNKKieiL6t.-Pxcj2-dTl47HKWi?startTime=1631116787000)
-  * [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Slides_alishah/Crypto1_contd.pdf)
+### January 29: Intro to Cryptographic Primitives II (Symmetric key crypto continued)
+* Reading: 
  
 ### 9/13: Intro to Cryptographic Primitives III (Symmetric crypto)
 * [Weekly HW 1 is released (Due Sept. 22)](https://github.com/matthewdgreen/practicalcrypto/blob/master/Assignments/weekly1.pdf)
