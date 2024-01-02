@@ -98,7 +98,9 @@ Except where explicitly noted, all assignments are to be completed *individually
 
 ### March 13: MIDTERM (in class)
 
-### March 20, March 22: *JHU Spring break*
+### March 20: Spring break
+
+### March 22: Spring break
 
 ### March 27: MPC and Private Computation III
 
