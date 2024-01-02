@@ -48,7 +48,7 @@ Except where explicitly noted, all assignments are to be completed *individually
 * Reading: [Boneh/Shoup Textbook](https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_6.pdf), Chapter 3, beginning of chapter through Section 3.3
  
 ### January 31: Intro to Cryptographic Primitives III (Symemtric key crypto continued)
-* Reading: [Boneh/Shoup Textbook](https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_6.pdf), Chapter 3, beginning of chapter through Section 3.6, Sections 3.8 and 3.9 
+* Reading: [Boneh/Shoup Textbook](https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_6.pdf), Section 3.6, Sections 3.8 and 3.9
  
 
 ### 9/15: Intro to Cryptographic Primitives IV (Public-key crypto I)
