@@ -5,6 +5,7 @@ _Dates are subject to radical & arbitrary change. Reading assignments are due pr
 * Dan Boneh, Victor Shoup: [**A Graduate Course in Applied Cryptography v0.6**](https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_6.pdf) (PDF available online)
 * Ross Anderson: [**Security Engineering**](http://www.cl.cam.ac.uk/~rja14/book.html) (PDFs available online)
 * _Optional Reference:_ Alfred J. Menezes, Paul C. van Oorschot and Scott A. Vanstone: [Handbook of Applied Cryptography](https://cacr.uwaterloo.ca/hac/) (PDFs available online)
+* [[Assignments]]
 
 * Class Piazza: 
 * Turn in assignments via Gradescope
