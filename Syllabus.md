@@ -41,6 +41,7 @@ Except where explicitly noted, all assignments are to be completed *individually
 ### January 22: Introduction  
 * Reading: [Boneh/Shoup Textbook](https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_6.pdf), Chapter 2, from chapter start through the end of Section 2.1
 * [Slides](https://github.com/matthewdgreen/practicalcrypto2024/blob/main/Intro.pdf)
+* [Recording](https://wse.zoom.us/rec/share/h3Cj71wlvebAK2sq7f7lFpb8KMT17nwyEBTCRfWjnfrjIw4IyoQAGqixws64UquI.qpPl07u9tNGo3GkU)
 
 ### January 24: Intro to Cryptographic Primitives I (Symmetric key crypto)
 * Reading: [Boneh/Shoup Textbook](https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_6.pdf), Chapter 2, Sections 2.2 through 2.2.2 and section 2.3.1
