@@ -51,6 +51,7 @@ Except where explicitly noted, all assignments are to be completed *individually
 
 ### January 29: Intro to Cryptographic Primitives II (Symmetric key crypto continued)
 * Reading: [Boneh/Shoup Textbook](https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_6.pdf), Chapter 3, beginning of chapter through Section 3.3
+* Optional reading: [Stinson-Paterson](https://www.ic.unicamp.br/~rdahab/cursos/mo421-mc889/Welcome_files/Stinson-Paterson_CryptographyTheoryAndPractice-CRC%20Press%20%282019%29.pdf) Chapter 2.2.3, Index of Coincidence and Cryptanalysis of Vigenere
 * [Slides](https://github.com/matthewdgreen/practicalcrypto2024/blob/main/Slides/Crypto_2.pdf)
  
 ### January 31: Intro to Cryptographic Primitives III (Symmetric key crypto continued)
