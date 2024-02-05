@@ -58,7 +58,6 @@ Except where explicitly noted, all assignments are to be completed *individually
 * Reading: [Boneh/Shoup Textbook](https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_6.pdf), Section 3.6, Sections 3.8 and 3.9
 
 ### February 5: Intro to Cryptographic Primitives IV (Public-key crypto I)
-* [Project Proposals (Due February 14)](https://github.com/matthewdgreen/practicalcrypto2024/wiki/Course-Project)
 * Reading: [Boneh/Shoup Textbook](https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_6.pdf), Appendix A (Basic Number Theory)
 
 ### February 7: Intro to Public Key Crypto Mathematics
@@ -66,6 +65,7 @@ Except where explicitly noted, all assignments are to be completed *individually
 * Reading: [Twenty Years of Attacks on RSA](https://crypto.stanford.edu/~dabo/papers/RSA-survey.pdf)
 
 ### February 12: Crypto Primitives V (Public-key crypto cont'd II)
+* [Project Proposals (Due February 21)](https://github.com/matthewdgreen/practicalcrypto2024/wiki/Course-Project)
 * Reading: [Boneh/Shoup Textbook](https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_6.pdf), Section 10.4 (Diffie-Hellman)
 * Reading: [Imperfect Forward Secrecy](https://weakdh.org/imperfect-forward-secrecy-ccs15.pdf)
 * Section 601.445
