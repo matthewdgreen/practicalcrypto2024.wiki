@@ -7,6 +7,8 @@ Here are some project ideas:
 * **Improve the age crypto software.** Propose improvements to the [age](https://github.com/FiloSottile/age) encryption software, such as the use of post-quantum algorithms. Implement them.
 * **Extend or find applications for PrivacyPass and TrustTokens.** 
 * **Implement ZK circuits for Ethereum.** For example, implement a game such as [DarkForest](https://blog.zkga.me/announcing-darkforest) or another application. 
+* **Look closely at Apple and Google's end-to-end encrypted cloud backup systems, and write a paper on how they work (including possible reverse engineering) and improvements to them. How much data do they encrypt? What is uptake?**
+* **Design and/or implement better MFA schemes. Research existing systems such as TOTP/HOTP.**
 * **Design and write a deterministic password manager.** This would take in a seed password (or better, generate one) and produce all of the passwords for different websites. Such projects exist, but almost all have flaws of some sort. See if you can improve upon what's been done.
 * **Better passwords.** Explore a better scheme for designing and generating memorable strong passwords for encryption schemes. Your passwords should have strength at least 2^50. Consider a user study to verify that your ideas work.
 * **Can ransomware be prevented or made better?** Can we find ways to block ransomware from encrypting systems? Also: current ransomware payments don't always guarantee that you'll get the key to decrypt your files. Can you design a conditional payment mechanism for Bitcoin or Ethereum that guarantees you will get the key -- or the payment does not go through? Note: this is ex
