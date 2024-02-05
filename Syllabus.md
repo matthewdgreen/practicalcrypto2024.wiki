@@ -47,7 +47,7 @@ Except where explicitly noted, all assignments are to be completed *individually
 * Reading: [Boneh/Shoup Textbook](https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_6.pdf), Chapter 2, Sections 2.2 through 2.2.2 and section 2.3.1
 * Assignment 1 is released (Due February 8)
 * [Slides](https://github.com/matthewdgreen/practicalcrypto2024/blob/main/Slides/Crypto_1.pdf)
-* [Recording](https://wse.zoom.us/rec/share/H3NxayVPG7xMUKPPPk19fJHsek3cTBLFTlRX_8FQm4HQjbvFOioc71kVhIW9bI8J.GjMzHmt9tFAPQdIz?startTime=1706126392000)
+* [Recording](https://wse.zoom.us/rec/share/ViYC9SKtBZ55LJY2Q3oDNLl2GH2n5PiueegkZ9sXaDTpSTDuuuk3nkEjJ6qz7ymr.nQcBrq_5CDQXBCGl)
 
 ### January 29: Intro to Cryptographic Primitives II (Symmetric key crypto continued)
 * Reading: [Boneh/Shoup Textbook](https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_6.pdf), Chapter 3, beginning of chapter through Section 3.3
@@ -56,6 +56,8 @@ Except where explicitly noted, all assignments are to be completed *individually
  
 ### January 31: Intro to Cryptographic Primitives III (Symmetric key crypto continued)
 * Reading: [Boneh/Shoup Textbook](https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_6.pdf), Section 3.6, Sections 3.8 and 3.9
+* [Recording](https://wse.zoom.us/rec/play/15x9WLJWuRwInJWKHUAsARzOBCjo3ReAdv8GhxEUq2uqf2kJsa9UVXPsABEYruNtDiOPw9nulmtVA9j4.ygQhj4_qt94xiLNF?canPlayFromShare=true&from=share_recording_detail&continueMode=true&componentName=rec-play&originRequestUrl=https%3A%2F%2Fwse.zoom.us%2Frec%2Fshare%2F3BP44UINnJ8pU_lGSPTQAk3J0G393uGnwDOmV1_zJEEVryLzllhiQmWBfB5Wb9Lx.Yycpv3zT-nueH5DD%3F_x_zm_rtaid%3DHIlftWWfQ4StMKerQYNPSQ.1707158031017.82faa2ddb749a25705b3a9102732e072%26_x_zm_rhtaid%3D812)
+* [Slides](https://github.com/matthewdgreen/practicalcrypto2024/blob/main/Slides/Crypto_3.pdf)
 
 ### February 5: Intro to Cryptographic Primitives IV (Public-key crypto I)
 * Reading: [Boneh/Shoup Textbook](https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_6.pdf), Appendix A (Basic Number Theory)
