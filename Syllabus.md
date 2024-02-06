@@ -61,6 +61,8 @@ Except where explicitly noted, all assignments are to be completed *individually
 
 ### February 5: Intro to Cryptographic Primitives IV (Public-key crypto I)
 * Reading: [Boneh/Shoup Textbook](https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_6.pdf), Appendix A (Basic Number Theory)
+* [Recording](https://wse.zoom.us/rec/share/7EJxS0JJLYoXyBcvA6aFg4-Kf13n1ddrvGRF8jOA9rNq-bZYTHYEeL3AYHgrW5J5.iCYTyYP2PMYTgwJe?startTime=1707163192000)
+* [Slides](https://github.com/matthewdgreen/practicalcrypto2024/blob/main/Slides/Crypto_4.pdf)
 
 ### February 7: Intro to Public Key Crypto Mathematics
 * Reading: [Boneh/Shoup Textbook](https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_6.pdf), Section 10.3 (RSA)
