@@ -74,12 +74,8 @@ Except where explicitly noted, all assignments are to be completed *individually
 * [Project Proposals (Due February 21)](https://github.com/matthewdgreen/practicalcrypto2024/wiki/Course-Project)
 * Reading: [Boneh/Shoup Textbook](https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_6.pdf), Section 10.4 (Diffie-Hellman)
 * Reading: [Imperfect Forward Secrecy](https://weakdh.org/imperfect-forward-secrecy-ccs15.pdf)
-* Section 601.445
-  * [Cloud recording](https://wse.zoom.us/rec/share/gvLFIbigDLmsVpuhV7B7iLdd7HYfgX1YEKKn8gYAfGIA-pqIVqVl8YMMrolP6cwf.e8B6AxLZ43EWlPug)
-  * [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Slides_alishah/Crypto2_contd.pdf)
-* Section 601.645
-  * [Cloud Recording]
-  * [Slides](https://github.com/matthewdgreen/practicalcrypto/blob/master/Slides/Crypto1-Complete.pdf)
+* [Slides](https://github.com/matthewdgreen/practicalcrypto2024/blob/main/Slides/Crypto_6.pdf)
+* [Recording](https://wse.zoom.us/rec/share/kfFfJ4njfz7DxK-zU38jHEqqvVFon8afKGapWza3B9rNmD2yuLLEBeTsctfTYmLQ.90alLk285zWEloKi)
 
 ### February 14: Intro to Elliptic Curve Crypto
 * Reading: [Boneh/Shoup Textbook](https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_6.pdf), Chapter 15 (start) through Section 15.4
