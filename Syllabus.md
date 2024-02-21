@@ -77,12 +77,16 @@ Except where explicitly noted, all assignments are to be completed *individually
 * [Slides](https://github.com/matthewdgreen/practicalcrypto2024/blob/main/Slides/Crypto_6.pdf)
 * [Recording](https://wse.zoom.us/rec/share/kfFfJ4njfz7DxK-zU38jHEqqvVFon8afKGapWza3B9rNmD2yuLLEBeTsctfTYmLQ.90alLk285zWEloKi)
 
-### February 14: Intro to Elliptic Curve Crypto
+### February 14: Asymmetric Cryptography (finished)/Protocols
 * Reading: [Boneh/Shoup Textbook](https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_6.pdf), Chapter 15 (start) through Section 15.4
 * [Weekly HW 2 is released]
+* [Slides](https://github.com/matthewdgreen/practicalcrypto2024/blob/main/Slides/Protocols_1.pdf)
+* [Recording](https://wse.zoom.us/rec/share/ZFbfEupcQiOOeTw0rMYfCk4UPYCBn2saWdl1u7dseT9J9FkOX0-JawgUcGkX-OXB.Fq8H6NBkzpIKyaGv)
  
 ### February 19: Protocols I, TLS
 * Reading: [Mining your Ps and Qs](https://factorable.net/weakkeys12.extended.pdf)
+* [Slides](https://github.com/matthewdgreen/practicalcrypto2024/blob/main/Slides/Protocols_2.pdf)
+* [Recording](https://wse.zoom.us/rec/share/j5jLwPUZ05iKUOkANyEHo1QuthPNo-Lq0SRKWXZfazUqKBpRblrjSm212K54EAIr.knVrdievPTLeTEMf?startTime=1708372806000)
 
 ### February 21: Protocols II, TLS Continued
 * Reading: [Wagner, Schneier: Analysis of SSL 3.0](https://www.schneier.com/academic/paperfiles/paper-ssl-revised.pdf)
