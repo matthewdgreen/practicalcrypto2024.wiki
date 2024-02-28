@@ -93,11 +93,13 @@ Except where explicitly noted, all assignments are to be completed *individually
 
 ### February 26: Protocols 3: TLS Attacks
 * Reading: [Boneh/Shoup Textbook](https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_6.pdf), Section 21.10 (TLS session startup)
+* [Slides](https://github.com/matthewdgreen/practicalcrypto2024/blob/main/Slides/Protocols_4.pdf)
+* [Recording](https://wse.zoom.us/rec/share/Rx1AC9QXtZRpWtjTqDXD0SmPtHnS2ZFjeCQfkXPLyCXiZaOSn63es3P3dsj9OfEt.GlxWkyL_r0fNkhPf?startTime=1708977642000)
 
 ### February 28: Protocols 4: Signal
 * Reading: Borisov, Goldberg, Brewer [Off-the-Record Communication](https://otr.cypherpunks.ca/otr-wpes.pdf)
 * Reading: [Private contact discovery for Signal](https://signal.org/blog/private-contact-discovery/)
-* Assignment 2 is released
+
 
 ### March 4: Side Channels I
 * Reading: [Boneh/Shoup Textbook](https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_6.pdf), Section 4.3.2
