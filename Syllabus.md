@@ -99,13 +99,17 @@ Except where explicitly noted, all assignments are to be completed *individually
 ### February 28: Protocols 4: Signal
 * Reading: Borisov, Goldberg, Brewer [Off-the-Record Communication](https://otr.cypherpunks.ca/otr-wpes.pdf)
 * Reading: [Private contact discovery for Signal](https://signal.org/blog/private-contact-discovery/)
-
+* [Recording](https://wse.zoom.us/rec/share/_LLpWp2j8o6Cy-rig7cTK6qWMk0BQoO1bmLF4IO-rc_vW0TT-dtyK5u_WYHzTffM._i5XoJBt4fS15xdb?startTime=1709150530000)
 
 ### March 4: Side Channels I
 * Reading: [Boneh/Shoup Textbook](https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_6.pdf), Section 4.3.2
+* [Slides](https://github.com/matthewdgreen/practicalcrypto2024/blob/main/Slides/SideChannels_1.pdf)
+* [Recording](https://wse.zoom.us/rec/share/wsJiEm6pL3IrKGomc8Ul09iDOg8P_ztUK4qVX7FSyA5DucFjf0DYCXeHuAmnT93w.1Gw1a2CXCJf9363u?startTime=1709582354000)
 
-### March 6: Side Channels II
+### March 6: Side Channels II/Hardware
 * Reading: [Remote timing attacks are practical](http://crypto.stanford.edu/~dabo/papers/ssl-timing.pdf)
+* [Slides](https://github.com/matthewdgreen/practicalcrypto2024/blob/main/Slides/SideChannels_Hardware_2.pdf)
+* [Recording[(https://wse.zoom.us/rec/share/MR1_4Fky0BOZutwn-5xnWhAfPg-39OBtzJqAP0WIWnxnVBrJ7NTvB0bx9irszdiy.64vDJHls6006uEoM?startTime=1709755242000)
 
 ### March 11: Multi-Party Computation and Private Computation I
 * Reading: [Boneh/Shoup Textbook](https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_6.pdf), Section 22.1 (Shamir Secret Sharing)
